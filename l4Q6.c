@@ -66,7 +66,7 @@ int main()
         mat[i] = (int *)malloc(C * sizeof(int));
     }
 
-    int minVal = 1000000000; // Like I hope there's no value that's lower than this in the matrix
+    int minVal = 1000000000; // Like I hope there's no way minimum value of the matrix is greater than this in the matrix
     // I just wanna compare and find min ele of the matrix mat!
     int maxVal = -1; // Cuz Q said it'll have only +ve ints ;)
 
